@@ -1,0 +1,15 @@
+# Virtual environment
+lang/
+.lang/
+
+# API keys
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local vector database
+qdrant_db/
+qdrant_db.zip
